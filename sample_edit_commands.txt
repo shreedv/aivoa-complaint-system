@@ -1,0 +1,14 @@
+Use these after an initial "Log Complaint" message, to test the Edit Complaint tool
+(natural-language corrections that must preserve all other fields):
+
+  "sorry, the batch number is BMX24602 and the affected quantity is 48 capsules"
+
+  "sorry, the batch number is CHG260712A and affected quantity is 50 kg 2 HDP drums"
+
+Sample initial "Log Complaint" prompts (type directly into the AI Co-Pilot chat box):
+
+  "Apollo Pharmacy reported discolored capsules in Amoxicillin capsules 500mg."
+
+  "Sunrise Retail Pharmacy found foreign particulate matter in Metformin HCl
+   500mg tablets, batch MET-500-B2214, manufactured 2026-03-10, expiry
+   2028-03-09. About 12kg quarantined so far. Looks serious, please prioritize."
